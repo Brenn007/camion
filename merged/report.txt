@@ -1,0 +1,33 @@
+mode=9  images lues=7279  gardées=7257  retirées=22
+
+classe                       train/realw       train/trash  validation/realw  validation/trash        test/realw        test/trash
+Cardboard                            369               321                46                40                46                40
+Food Organics                        328                 0                41                 0                41                 0
+Glass                                336               398                42                50                42                50
+Metal                                632               326                79                41                79                41
+Miscellaneous Trash                  395               109                50                14                50                14
+Paper                                400               466                50                58                50                58
+Plastic                              737               384                92                48                92                48
+Textile Trash                        254                 0                32                 0                32                 0
+Vegetation                           348                 0                44                 0                44                 0
+
+Doublons :
+doublon (1 gardée) : realwaste/Food Organics/Food Organics_81.jpg, realwaste/Food Organics/Food Organics_82.jpg
+doublon (1 gardée) : trashnet/cardboard/cardboard15.jpg, trashnet/cardboard/cardboard361.jpg
+doublon (1 gardée) : trashnet/cardboard/cardboard386.jpg, trashnet/cardboard/cardboard72.jpg
+CONFLIT (toutes retirées) : trashnet/glass/glass115.jpg, trashnet/metal/metal91.jpg
+CONFLIT (toutes retirées) : trashnet/glass/glass176.jpg, trashnet/plastic/plastic152.jpg
+CONFLIT (toutes retirées) : trashnet/glass/glass389.jpg, trashnet/plastic/plastic332.jpg
+doublon (1 gardée) : trashnet/metal/metal120.jpg, trashnet/metal/metal50.jpg
+doublon (1 gardée) : trashnet/paper/paper147.jpg, trashnet/paper/paper99.jpg
+doublon (1 gardée) : trashnet/paper/paper152.jpg, trashnet/paper/paper392.jpg
+doublon (1 gardée) : trashnet/paper/paper176.jpg, trashnet/paper/paper549.jpg
+doublon (1 gardée) : trashnet/paper/paper180.jpg, trashnet/paper/paper284.jpg
+doublon (1 gardée) : trashnet/paper/paper185.jpg, trashnet/paper/paper390.jpg
+doublon (1 gardée) : trashnet/paper/paper246.jpg, trashnet/paper/paper349.jpg
+doublon (1 gardée) : trashnet/paper/paper305.jpg, trashnet/paper/paper308.jpg
+doublon (1 gardée) : trashnet/paper/paper345.jpg, trashnet/paper/paper451.jpg
+doublon (1 gardée) : trashnet/paper/paper459.jpg, trashnet/paper/paper466.jpg
+doublon (1 gardée) : trashnet/paper/paper522.jpg, trashnet/paper/paper534.jpg
+doublon (1 gardée) : trashnet/paper/paper540.jpg, trashnet/paper/paper56.jpg
+doublon (1 gardée) : trashnet/paper/paper68.jpg, trashnet/paper/paper74.jpg

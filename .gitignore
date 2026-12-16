@@ -1,0 +1,6 @@
+.venv/
+runs/
+archive/
+realwaste-main/
+__pycache__/
+.DS_Store

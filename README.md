@@ -1,3 +1,7 @@
+CAMION
+
+
+thibaut mon petit
 # Dataset de déchets fusionné (RealWaste + TrashNet)
 
 Projet Ydays 2026-2027 : classification d'images de déchets pour le recyclage.
